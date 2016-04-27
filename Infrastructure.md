@@ -11,5 +11,5 @@ to block the execution process or there will be an exceptional situation, the co
 of **player** of corresponding player will be destroyed, that will lead to the loss. The use of<br />
 recursion is not recommended, because if the number of calls is not limited, there will be a stack<br />
 overflow which will lead to the destruction of the object **player**. To protect the interests of the<br />
-players all the loops in the game are asynchronous, which does not allow blocking the execution process.<br />
-With the same aim, each player can use 5 intervals (intervalSet) only.<br />
+players all the loops in the game are asynchronous, which does not allow blocking the execution<br />
+process. With the same aim, each player can use 5 intervals (intervalSet) only.<br />
