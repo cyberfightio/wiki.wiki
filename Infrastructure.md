@@ -24,6 +24,6 @@ cyberfight namespaces in the game. The **API** namespace is designed for standar
 and the **Community** namespace is a shared namespace for all users, which can be expanded by<br />
 them. The methods designed to use the chaining technology – a call chain. Each method returns a<br />
 reference to the context (CyberFight.API), so after that you can state a new method. It doesn’t<br />
-matter whether the methods in the call chain are synchronous or asynchronous, in any case they will<br />
-be executed in sequence, according to the order indicated in the code. Also, a call chain can be<br />
-organized in each element of the chain.<br />
+matter whether the methods in the call chain are synchronous or asynchronous, in any case they<br />
+will be executed in sequence, according to the order indicated in the code. Also, a call chain<br />
+can be organized in each element of the chain.<br />
