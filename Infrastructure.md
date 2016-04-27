@@ -43,14 +43,14 @@ Byte is the main mining game resource. By means of this resource you can:
 * Use some active abilities of the information object;
 * Attack the enemy.
 
-In the game the opponents’ bytes are opposite, so if some of them fall in the opponent’s<br />
-cluster, it destroys the corresponding number of his/her bytes. If you transfer a greater<br />
-number of bytes than there were in the opponent&#39;s cluster, the information object in<br />
-this cluster will be destroyed and only difference between bytes will remain in the cell.<br />
-If for some reason there are no bytes in your cell, your information object will be destroyed.<br />
+In the game the opponents’ bytes are opposite, so if some of them fall in the opponent’s
+cluster, it destroys the corresponding number of his/her bytes. If you transfer a greater
+number of bytes than there were in the opponent&#39;s cluster, the information object in
+this cluster will be destroyed and only difference between bytes will remain in the cell.
+If for some reason there are no bytes in your cell, your information object will be destroyed.
 
-Using special filters set by statuses, the number of incoming and outgoing bytes<br />
-can be changed.<br />
+Using special filters set by statuses, the number of incoming and outgoing bytes
+can be changed.
 
 ## Statuses
 
