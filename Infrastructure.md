@@ -13,3 +13,6 @@ recursion is not recommended, because if the number of calls is not limited, the
 overflow which will lead to the destruction of the object **player**. To protect the interests of the<br />
 players all the loops in the game are asynchronous, which does not allow blocking the execution<br />
 process. With the same aim, each player can use 5 intervals (intervalSet) only.<br />
+
+To get on the client the results of the activities on the server, use the object **outcome** (ref. API).<br />
+There you can create arbitrary fields where the information can be placed.<br />
