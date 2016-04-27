@@ -27,3 +27,11 @@ reference to the context (CyberFight.API), so after that you can state a new met
 matter whether the methods in the call chain are synchronous or asynchronous, in any case they<br />
 will be executed in sequence, according to the order indicated in the code. Also, a call chain<br />
 can be organized in each element of the chain.<br />
+
+## Storage
+
+A 5-Mbyte storage is provided for players on the server. Use these Mbytes in a careful way and<br />
+think in advance which objects to place on the server. To work with the storage the following<br />
+API methods are used:
+* `storageSet`;
+* `storageGet`;
