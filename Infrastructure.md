@@ -57,3 +57,7 @@ can be changed.
 There are effects in the game that add functionality to the information object. They
 are acquired when the object is created or by using the methods of information
 objects and can be both positive and negative.
+* vulnerability – the incoming bytes of the enemy in that cell will be 20% more;
+* defence - incoming bytes of the enemy in that cell will be 20% less;
+* armour X - the cell takes a fixed number X from each portion of the enemy’s damage;
+* off - in the cell to which this status is applied, the recharge time of the ability doesn’t change, i.e. it’s frozen.
