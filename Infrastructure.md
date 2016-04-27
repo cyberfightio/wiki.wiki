@@ -19,19 +19,19 @@ There you can create arbitrary fields where the information can be placed.<br />
 
 ## API
 
-The game API is a mechanism using which you can manipulate the game model. There are two<br />
-cyberfight namespaces in the game. The **API** namespace is designed for standard functions,<br />
-and the **Community** namespace is a shared namespace for all users, which can be expanded by<br />
-them. The methods designed to use the chaining technology – a call chain. Each method returns a<br />
-reference to the context (CyberFight.API), so after that you can state a new method. It doesn’t<br />
-matter whether the methods in the call chain are synchronous or asynchronous, in any case they<br />
-will be executed in sequence, according to the order indicated in the code. Also, a call chain<br />
-can be organized in each element of the chain.<br />
+The game API is a mechanism using which you can manipulate the game model. There are two
+cyberfight namespaces in the game. The **API** namespace is designed for standard functions,
+and the **Community** namespace is a shared namespace for all users, which can be expanded by
+them. The methods designed to use the chaining technology – a call chain. Each method returns a
+reference to the context (CyberFight.API), so after that you can state a new method. It doesn’t
+matter whether the methods in the call chain are synchronous or asynchronous, in any case they
+will be executed in sequence, according to the order indicated in the code. Also, a call chain
+can be organized in each element of the chain.
 
 ## Storage
 
-A 5-Mbyte storage is provided for players on the server. Use these Mbytes in a careful way and<br />
-think in advance which objects to place on the server. To work with the storage the following<br />
+A 5-Mbyte storage is provided for players on the server. Use these Mbytes in a careful way and
+think in advance which objects to place on the server. To work with the storage the following
 [API](https://github.com/cyberfightio/wiki/wiki/API) methods are used:
 * `storageSet`;
 * `storageGet`;
