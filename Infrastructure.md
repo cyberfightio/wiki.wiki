@@ -32,6 +32,6 @@ can be organized in each element of the chain.<br />
 
 A 5-Mbyte storage is provided for players on the server. Use these Mbytes in a careful way and<br />
 think in advance which objects to place on the server. To work with the storage the following<br />
-API methods are used:
+[API](https://github.com/cyberfightio/wiki/wiki/API) methods are used:
 * `storageSet`;
 * `storageGet`;
