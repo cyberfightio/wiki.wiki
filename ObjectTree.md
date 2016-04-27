@@ -32,3 +32,35 @@ Each game cell can contain an information object. All the objects form the Objec
   * **recharge time**: 10 seconds;
   * **cost**: any cost;
   * **effect**: adds to outgoing bytes 20%. The ability has peculiarities:
+    * In case of a miss all the launched bytes are lost;
+    * Does not create a cluster when the number of bytes transmitted to the cell is greater than the number of the enemy’s bytes.
+  * **method of application**: 
+```javascript 
+CyberFight.API.invoke(myPosition, ".shoot", [enemyPosition, count]);
+```
+* **Cost of creating**: 12 bytes.
+
+### Improver
+* **Description**: A support information object. It increases the damage done to the enemy or decreases the damage done to you.
+* **Activities**:
+  * _to increase_
+    * **recharge time**: 10 seconds;
+    * **cost**: 0 bytes;
+    * **effect**: puts on the cell status ‘vulnerable’, which adds to the incoming bytes 20%. The effect can be applied to opponent's cell;
+    * **method of application**:
+```javascript
+CyberFight.API.invoke(myPosition, ".increase", [enemyPosition]);
+```
+
+    * **duration of the effect** is 10 seconds.
+  * _to defend_
+    * **recharge time**: 10 seconds;
+    * **cost**: 0 bytes;
+    * **effect**: put on the cell status ‘protected’ , which take away from the incoming bytes of enemy 20%. The effect can be applied to your cell only;
+    * **method of application**:
+```javascript
+CyberFight.API.invoke(myPosition, ".decrease", [anotherMyPosition]);
+```
+
+    * **duration of the effect** is 10 seconds.
+* **Cost of creating**: 18 bytes.
