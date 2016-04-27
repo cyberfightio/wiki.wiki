@@ -19,3 +19,16 @@ Each game cell can contain an information object. All the objects form the Objec
 
 ### Cluster
 * **Description**: A basic information object. It has no abilities. The cluster is formed when there is at least 1 byte of the player in the cell.
+
+### Factory
+* **Description**: An extractive information object.
+* **Passive action**: _mine_
+  * **effect**: produces one byte in 3 seconds.
+* **Cost of creating**: 10 bytes.
+
+### Shooter
+* **Description**: An attacking information object, capable of inflicting increased damage.
+* **Activities**: _to attack_
+  * **recharge time**: 10 seconds;
+  * **cost**: any cost;
+  * **effect**: adds to outgoing bytes 20%. The ability has peculiarities:
