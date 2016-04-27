@@ -16,3 +16,13 @@ process. With the same aim, each player can use 5 intervals (intervalSet) only.<
 
 To get on the client the results of the activities on the server, use the object **outcome** (ref. [API](https://github.com/cyberfightio/wiki/wiki/API)).<br />
 There you can create arbitrary fields where the information can be placed.<br />
+
+## API
+
+The game API is a mechanism using which you can manipulate the game model. There are two<br />
+cyberfight namespaces in the game. The **API** namespace is designed for standard functions,<br />
+and the **Community** namespace is a shared namespace for all users, which can be expanded by them.<br />
+The methods designed to use the chaining technology – a call chain. Each method returns a reference<br />
+to the context (CyberFight.API), so after that you can state a new method. It doesn’t matter whether<br />
+the methods in the call chain are synchronous or asynchronous, in any case they will be executed in sequence,<br />
+according to the order indicated in the code. Also, a call chain can be organized in each element of the chain.<br />
