@@ -6,12 +6,12 @@
 
 Two players compete by writing a code. The code is executed on the server in an<br />
 internal object named **model**. Each player works with a model in a special object<br />
-named **player**. This object can use the **API ** to interact with the model. But if the<br />
+named **player**. This object can use the **API** to interact with the model. But if the<br />
 code executed inside **player** will try to block the implementation process or there<br />
 will be an exceptional situation, the copy of the object of **player** of<br />
 corresponding player will be destroyed, that will lead to the loss. The use of<br />
 recursion is not recommended, because if the number of calls is not limited, there<br />
 will be a stack overflow which will lead to the destruction of the object **player**.<br />
 To protect the interests of the players all the loops in the game are asynchronous,<br />
-which does not allow blocking the progress. With the same aim, each player can<br />
+which does not allow blocking the execution process. With the same aim, each player can<br />
 use 5 intervals (intervalSet) only.<br />
