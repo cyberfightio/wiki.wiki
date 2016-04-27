@@ -35,3 +35,25 @@ think in advance which objects to place on the server. To work with the storage 
 [API](https://github.com/cyberfightio/wiki/wiki/API) methods are used:
 * `storageSet`;
 * `storageGet`;
+
+## Bytes
+
+Byte is the main mining game resource. By means of this resource you can:
+* Create an information object;
+* Use some active abilities of the information object;
+* Attack the enemy.
+
+In the game the opponents’ bytes are opposite, so if some of them fall in the opponent’s<br />
+cluster, it destroys the corresponding number of his/her bytes. If you transfer a greater<br />
+number of bytes than there were in the opponent&#39;s cluster, the information object in<br />
+this cluster will be destroyed and only difference between bytes will remain in the cell.<br />
+If for some reason there are no bytes in your cell, your information object will be destroyed.<br />
+
+Using special filters set by statuses, the number of incoming and outgoing bytes<br />
+can be changed.<br />
+
+## Statuses
+
+There are effects in the game that add functionality to the information object. They
+are acquired when the object is created or by using the methods of information
+objects and can be both positive and negative.
