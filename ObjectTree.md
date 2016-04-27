@@ -13,5 +13,9 @@ Each game cell can contain an information object. All the objects form the Objec
 3. **Detector**<br />
 4. **Defender**<br />
 5. **Disabler**<br />
-6. **Generator**
+6. **Generator**<br />
 
+## Types of the information objects
+
+### Cluster
+* **Description**: A basic information object. It has no abilities. The cluster is formed when there is at least 1 byte of the player in the cell.
