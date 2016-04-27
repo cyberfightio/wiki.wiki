@@ -14,5 +14,5 @@ overflow which will lead to the destruction of the object **player**. To protect
 players all the loops in the game are asynchronous, which does not allow blocking the execution<br />
 process. With the same aim, each player can use 5 intervals (intervalSet) only.<br />
 
-To get on the client the results of the activities on the server, use the object **outcome** (ref. API).<br />
+To get on the client the results of the activities on the server, use the object **outcome** (ref. [API](https://github.com/cyberfightio/wiki/wiki/API)).<br />
 There you can create arbitrary fields where the information can be placed.<br />
