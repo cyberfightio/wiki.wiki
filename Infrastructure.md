@@ -7,10 +7,9 @@
 Two players compete by writing a code. The code is executed on the server in an internal object<br />
 named **model**. Each player works with a model in a special object named **player**. This object<br />
 can use the **API** to interact with the model. But if the code executed inside **player** will try<br />
-to block the implementation process or there will be an exceptional situation, the copy of the object<br />
+to block the execution process or there will be an exceptional situation, the copy of the object<br />
 of **player** of corresponding player will be destroyed, that will lead to the loss. The use of<br />
-recursion is not recommended, because if the number of calls is not limited, there<br />
-will be a stack overflow which will lead to the destruction of the object **player**.<br />
-To protect the interests of the players all the loops in the game are asynchronous,<br />
-which does not allow blocking the execution process. With the same aim, each player can<br />
-use 5 intervals (intervalSet) only.<br />
+recursion is not recommended, because if the number of calls is not limited, there will be a stack<br />
+overflow which will lead to the destruction of the object **player**. To protect the interests of the players<br />
+all the loops in the game are asynchronous, which does not allow blocking the execution process. With the same aim,<br />
+each player can use 5 intervals (intervalSet) only.<br />
