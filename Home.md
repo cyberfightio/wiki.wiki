@@ -1,1 +1,4 @@
 # How to start play CyberFight ?
+## Stage 1. Sign up
+### Image 1. Sign up
+![](https://camo.githubusercontent.com/c78dee6352a2e341a40f25542bf167c6a0769420/687474703a2f2f733031392e726164696b616c2e72752f693632382f313630322f37352f3535366434623863653338342e706e67)
