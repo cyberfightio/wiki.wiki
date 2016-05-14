@@ -163,6 +163,7 @@ Each element of the snapshot array contains the following fields :<br />
   **5** - Defender<br />
   **6** - Disabler<br />
   **7** - Improver<br />
+  **8** - Shooter<br />
 * `bytes : number` - number of bytes in the cluster;
 * `entityid : number` - the memory address on the field : 1 - the first cell , 256 - the last one;
 * `clientid : number` - contains ID of the client or the enemy, if the enemy has been detected.
